@@ -29,7 +29,9 @@ Tutorials: learnpython.org
 * Can print concatenating string
 
 `helloworld = "hello" + " " + "world"`
+
 `print(helloworld)` prints hello world
 
 `lotsofhellos = "hello" * 10` 
+
 `print(lotsofhellos)` // prints hello 10 times in a row, no spaces no new lines
