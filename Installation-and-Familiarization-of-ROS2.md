@@ -19,6 +19,7 @@ Download ROS2 with Debian Packages
 #3 Understanding ROS2 Packages and Workspace
 * A ROS2 package is a container for ROS2 code
 
+![Package](file:///C:/Users/lilsh/Downloads/IMG-2377.PNG)
 
 
 
