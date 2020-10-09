@@ -49,6 +49,7 @@ Different turtlesim executables:
 * draw_square (has the turtle draw a square)
 
 To get info/list nodes:
+
 `ros2 node info /"nodeName" node`
 
 `ros2 node list`
