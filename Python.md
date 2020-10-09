@@ -6,11 +6,11 @@ Tutorials: learnpython.org
 * Like arrays
 * Can contain any type of variable & can contain as many variables as you want
 
-`my list = []`
+`mylist = []`
 
 `mylist.append(1)`
 
-`my list.append(2)`
+`mylist.append(2)`
 
 `mylist.append(3)`
 
