@@ -1,0 +1,1 @@
+Please inquire.... I have a more detailed GoogleDoc that I use to document my progress including all the errors I encountered and what I did to resolve them. I will send the link to it if desired.
