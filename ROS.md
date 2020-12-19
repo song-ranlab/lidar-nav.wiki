@@ -1,6 +1,6 @@
-ROS Eloquent was installed (Foxy was not building well)
+ROS Melodic
 
-Built following: https://index.ros.org/doc/ros2/Installation/Eloquent/Linux-Development-Setup/
+This runs with the ROS driver from the Ouster website, Downloads.
 
 Must be sourced every time a terminal is opened.
-`source ~/ros2_eloquent/install/setup.bash`
+`source /opt/ros/melodic/install/setup.bash`
